@@ -175,8 +175,8 @@ O verificador é textual e não substitui um teste. Ele garante que a função f
 
 ## Veja também
 
-- [01 Build e empacotamento](01_build_e_empacotamento): as macros que produzem o app C, Lua e Rust.
-- [08 Scripting Lua](08_scripting_lua): o `LuaVM` e o `require` sobre o `Vfs`, que é outro caminho de script.
+- [02 Build e empacotamento](02_build_e_empacotamento): as macros que produzem o app C, Lua e Rust.
+- [09 Scripting Lua](09_scripting_lua): o `LuaVM` e o `require` sobre o `Vfs`, que é outro caminho de script.
 - [11 Referência da API](11_referencia_da_api): mapa de headers e códigos de resultado.
 - [12 Solução de problemas](12_solucao_de_problemas): o que fazer quando o verificador acusa paridade quebrada.
 - [tools/check_bindings.py](https://github.com/SterTheStar/zsdk/blob/main/tools/check_bindings.py): a lista de checagens e o dicionário de subsistemas.
