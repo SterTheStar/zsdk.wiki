@@ -108,6 +108,19 @@
 - [Veja também](08_audio_rede_seguranca#veja-também)
 
 </details>
+<details>
+<summary><a href="13_zeeboids">Zeeboids</a></summary>
+
+- [Visão rápida](13_zeeboids#visão-rápida)
+- [Pré-requisitos](13_zeeboids#pré-requisitos)
+- [Conceitos](13_zeeboids#conceitos)
+- [Uso passo a passo](13_zeeboids#uso-passo-a-passo)
+- [Avatar completo com as peças do app](13_zeeboids#avatar-completo-com-as-peças-do-app)
+- [Referência da API](13_zeeboids#referência-da-api)
+- [Limites e armadilhas](13_zeeboids#limites-e-armadilhas)
+- [Veja também](13_zeeboids#veja-também)
+
+</details>
 
 ### Linguagens
 
